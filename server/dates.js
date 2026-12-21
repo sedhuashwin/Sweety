@@ -13,7 +13,6 @@ export function isDate(value) {
 }
 
 export function reportRanges(date) {
-  const [year, month] = date.split('-').map(Number);
   // Set UTC month on an already valid date to handle year and leap-day boundaries.
   const first = new Date(date + 'T00:00:00Z');
   first.setUTCDate(1);

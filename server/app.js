@@ -114,7 +114,7 @@ export function createApp({ pool, secret, timeZone = 'Asia/Kolkata', now = () =>
       // Serialize writes by this user; DB uniqueness remains the final safety net.
       await client.query('SELECT id FROM users WHERE id = $1 FOR UPDATE', [req.user.id]);
       if (id !== null) {
-        const owned = await client.query('SELECT id FROM readings WHERE id = $1 AND user_id = $2', [id, req.user.id]);
+        const owned = await client.query('SELECT id FROM readings WHERE id = $1 AND user_id = $2 FOR UPDATE', [id, req.user.id]);
         if (!owned.rowCount) {
           await client.query('ROLLBACK');
           return fail(res, 404, 'Reading not found.');
