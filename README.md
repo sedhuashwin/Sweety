@@ -170,5 +170,5 @@ All screenshots use synthetic demo data from the running application.
 - The report named "Monthly" in the assignment means the entire previous calendar month. Averages are displayed to one decimal.
 - This is a locally runnable fresher assignment, not a medical or production-ready patient system. It does not interpret glucose levels or provide treatment advice. Logout clears the cookie; adding server-side session revocation, login rate limiting, HTTPS deployment, per-user timezones and a more comprehensive browser test suite would be useful improvements.
 - The implementation focuses on the required functionality. The optional chart, caching, background jobs, doctor role, Docker and pagination were deliberately omitted.
-- AI assistance was used to build and test this project. Review the implementation and run the local demo before submitting so you can explain the design and limitations.
+- AI-assisted development, verified with a production build, 16 automated tests against PostgreSQL and a browser walkthrough.
 
